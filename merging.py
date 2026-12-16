@@ -25,6 +25,10 @@ print(pd.merge(df1,df2,how="left"))
 
 """
 CONCAT - does not require common cols
+
 """
 print("\n")
 print(pd.concat([df1,df2]))
+
+
+#df.sort_values(by="gdp", ascending=False).head(3)
